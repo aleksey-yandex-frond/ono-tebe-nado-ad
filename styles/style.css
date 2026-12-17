@@ -1,4 +1,22 @@
 
+/* ШРИФТЫ */
+
+@font-face {
+  font-family: Raleway;
+  src: url("../fonts/Raleway-Regular.woff2") format("woff2"),
+       url("../fonts/Raleway-Regular.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Raleway;
+  src: url("../fonts/Raleway-Bold.woff2") format("woff2"),
+       url("../fonts/Raleway-Bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
 /* ОБЩИЕ НАСТРОЙКИ */
 
 *,
@@ -177,7 +195,7 @@ img {
 .cover__description p {
   font-family: Raleway, sans-serif;
   font-size: 22px;
-  font-weight: normal;
+  font-weight: 400;
   line-height: 1.2;
   word-spacing: normal;
   white-space: nowrap;
@@ -198,7 +216,7 @@ img {
   text-decoration: none;
   font-family: Raleway, sans-serif;
   font-size: 22px;
-  font-weight: normal;
+  font-weight: 400;
   line-height: 1.2;
   transition: background-color 0.3s;
 }
@@ -378,7 +396,7 @@ img {
 
 /* ПЛАНШЕТЫ */
 
-@media (max-width: 1100px) {
+@media (max-width: 1000px) {
   .header {
     padding: 50px 30px;
     grid-template-columns: minmax(0, 1fr) 130px minmax(0, 1fr);
