@@ -1,22 +1,3 @@
-
-/* ШРИФТЫ */
-
-@font-face {
-  font-family: Raleway;
-  src: url("../fonts/Raleway-Regular.woff2") format("woff2"),
-       url("../fonts/Raleway-Regular.woff") format("woff");
-  font-weight: 400;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: Raleway;
-  src: url("../fonts/Raleway-Bold.woff2") format("woff2"),
-       url("../fonts/Raleway-Bold.woff") format("woff");
-  font-weight: 700;
-  font-display: swap;
-}
-
 /* ОБЩИЕ НАСТРОЙКИ */
 
 *,
@@ -79,14 +60,18 @@ img {
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
-  gap: 20px;
-  padding-left: 22px;
+  gap: 32px;
   white-space: nowrap;
   list-style: circle;
+  text-transform: lowercase;
 }
 
 .header__menu-item {
   font-size: 18px;
+}
+
+.header__menu-item:first-child {
+  list-style: none;
 }
 
 .header__menu-link {
@@ -113,7 +98,7 @@ img {
   width: 240px;
   justify-self: end;
   font-size: 18px;
-  line-height: 1.4;
+  line-height: 24px;
   font-style: normal;
 }
 
@@ -125,14 +110,15 @@ img {
 }
 
 .header__address p {
-  margin-top: 5px;
+  max-width: 210px;
 }
 
 /* ГЛАВНЫЙ ЭКРАН */
 
 .cover {
+  width: 100%;
   min-height: 757px;
-  margin: 0 50px;
+  margin: 0;
   padding: 165px 50px 50px;
   position: relative;
   display: flex;
@@ -171,10 +157,12 @@ img {
 }
 
 .cover__title-part_center {
+  padding-left: 30px;
   text-align: center;
 }
 
 .cover__title-part_right {
+  margin-right: -30px;
   text-align: right;
 }
 
@@ -189,34 +177,31 @@ img {
   flex-wrap: nowrap;
   gap: 30px;
   width: 100%;
-  min-width: 0;
 }
 
 .cover__description p {
   font-family: Raleway, sans-serif;
   font-size: 22px;
-  font-weight: 400;
+  font-weight: normal;
   line-height: 1.2;
-  word-spacing: normal;
+  word-spacing: 18px;
   white-space: nowrap;
-  flex: 1 1 auto;
-  min-width: 0;
 }
 
 .cover__button {
-  min-width: 260px;
+  min-width: 256px;
   min-height: 52px;
   padding: 0 20px;
   display: flex;
   justify-content: center;
   align-items: center;
-  flex: 0 0 auto;
+  flex-shrink: 0;
   border: 1px solid #fff;
   color: #fff;
   text-decoration: none;
   font-family: Raleway, sans-serif;
   font-size: 22px;
-  font-weight: 400;
+  font-weight: normal;
   line-height: 1.2;
   transition: background-color 0.3s;
 }
@@ -228,10 +213,11 @@ img {
 /* ЛОТЫ */
 
 .lots {
-  padding: 180px 50px 0;
+  padding: 180px 24px 0;
 }
 
 .lots__heading {
+  margin-left: 40px;
   margin-bottom: 27px;
   font-size: 40px;
   line-height: 1.2;
@@ -246,13 +232,13 @@ img {
 }
 
 .lots__item {
-  min-height: 563px;
+  min-height: 596px;
 }
 
 .lot {
-  min-height: 563px;
+  min-height: 596px;
   height: 100%;
-  padding: 40px;
+  padding: 48px 40px;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -282,7 +268,7 @@ img {
   font-size: 22px;
   line-height: 1.2;
   text-decoration: underline;
-  text-underline-offset: 4px;
+  text-underline-offset: 3px;
   font-weight: bold;
 }
 
@@ -298,6 +284,8 @@ img {
   display: inline-block;
   margin: 30px 0 0 40px;
   font-size: 20px;
+  line-height: 24px;
+  text-transform: lowercase;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -305,9 +293,9 @@ img {
 /* ОБ АУКЦИОНЕ */
 
 .about {
-  padding: 180px 50px 0;
+  padding: 155px 24px 0;
   display: grid;
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: 334px 1fr;
   column-gap: 25px;
 }
 
@@ -328,18 +316,19 @@ img {
 }
 
 .about__content {
-  padding-top: 60px;
+  padding-top: 100px;
 }
 
 .about__title {
   margin-bottom: 100px;
   font-size: 40px;
   line-height: 1.2;
+  font-weight: bold;
 }
 
 .about__text {
   font-size: 20px;
-  line-height: 1.2;
+  line-height: 24px;
 }
 
 .about__text p + p {
@@ -358,13 +347,10 @@ img {
 }
 
 .footer__address {
+  width: 240px;
   font-size: 18px;
-  line-height: 1.4;
+  line-height: 24px;
   font-style: normal;
-}
-
-.footer__address p {
-  margin-top: 5px;
 }
 
 .footer__menu {
@@ -375,17 +361,22 @@ img {
 .footer__menu-list {
   list-style: none;
   font-size: 18px;
-  line-height: 1.4;
+  line-height: 24px;
+  text-transform: lowercase;
 }
 
 .footer__menu-list a {
   text-underline-offset: 4px;
 }
 
+.footer__menu-list li:first-child a {
+  text-decoration: none;
+}
+
 .footer__social-list {
   display: flex;
   justify-content: flex-end;
-  gap: 25px;
+  gap: 48px;
   list-style: none;
 }
 
@@ -408,7 +399,7 @@ img {
   }
 
   .header__menu-list {
-    gap: 10px;
+    gap: 20px;
   }
 
   .header__menu-item,
@@ -418,13 +409,20 @@ img {
 
   .cover {
     min-height: 600px;
-    margin: 0 30px;
     padding: 100px 30px 35px;
   }
 
   .cover__title {
     font-size: 65px;
     letter-spacing: 15px;
+  }
+
+  .cover__title-part_center {
+    padding-left: 15px;
+  }
+
+  .cover__title-part_right {
+    margin-right: -15px;
   }
 
   .cover__description {
@@ -438,7 +436,7 @@ img {
 
   .cover__button {
     min-width: 230px;
-    font-size: 22px;
+    font-size: 20px;
   }
 
   .lots__list {
@@ -455,6 +453,10 @@ img {
 
   .lot__text {
     font-size: 16px;
+  }
+
+  .about {
+    grid-template-columns: 1fr 2fr;
   }
 }
 
@@ -494,13 +496,20 @@ img {
 
   .cover {
     min-height: 450px;
-    margin: 0 15px;
     padding: 80px 20px 25px;
   }
 
   .cover__title {
     font-size: clamp(35px, 10vw, 60px);
     letter-spacing: 10px;
+  }
+
+  .cover__title-part_center {
+    padding-left: 10px;
+  }
+
+  .cover__title-part_right {
+    margin-right: -10px;
   }
 
   .cover__description {
@@ -517,7 +526,7 @@ img {
 
   .cover__button {
     min-width: 200px;
-    font-size: 16px;
+    font-size: 14px;
   }
 
   .lots,
@@ -534,6 +543,7 @@ img {
     grid-template-columns: 1fr;
   }
 
+  .lots__item,
   .lot {
     min-height: 450px;
   }
